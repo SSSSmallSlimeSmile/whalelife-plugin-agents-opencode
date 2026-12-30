@@ -21,7 +21,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { mkdir } from "node:fs/promises";
 import { homedir } from "node:os";
 import { join } from "node:path";
-import { IS_MAC, IS_WINDOWS, cacheHome, dataHome, executableFile, findExecutable, killTree } from "./shared/platform.ts";
+import { IS_MAC, IS_WINDOWS, cacheHome, dataHome, executableFile, findExecutable, killTree } from "../../shared/platform.ts";
 
 export type OpenCodeConfig = {
   /** OpenCode HTTP 服务地址；留空自动发现本机 service.json。局域网可填 http://<主机>:28894 */

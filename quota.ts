@@ -8,8 +8,8 @@
  *  所以卡片上显示的是「用量」，不是「余额」——写清楚，别让人以为漏了一行。
  */
 import { spawnSync } from "node:child_process";
-import { writeQuota } from "./shared/quota.ts";
-import type { Quota } from "./shared/quota.ts";
+import { writeQuota } from "../../shared/quota.ts";
+import type { Quota } from "../../shared/quota.ts";
 import { findOpenCodeCli } from "./opencode.ts";
 import type { OpenCodeConfig } from "./opencode.ts";
 

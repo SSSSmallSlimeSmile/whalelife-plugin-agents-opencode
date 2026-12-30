@@ -8,9 +8,9 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { normalizeOpenCode as normalize, opencodeCatalog, opencodeRun, opencodeStatus } from "./opencode.ts";
 import type { OpenCodeConfig as Config } from "./opencode.ts";
-import { makeJobs } from "./shared/jobs.ts";
-import { notifyJob, settle } from "./shared/finish.ts";
-import { reconcileJobs } from "./shared/reconcile.ts";
+import { makeJobs } from "../../shared/jobs.ts";
+import { notifyJob, settle } from "../../shared/finish.ts";
+import { reconcileJobs } from "../../shared/reconcile.ts";
 import { refreshOpenCodeQuota } from "./quota.ts";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
